@@ -1,0 +1,70 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(60, 63, 75);
+}
+h2{
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 50px;
+    right: 813px;
+}
+#semaforo{
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    border: solid 7px black;
+}
+#mensagem{
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+button{
+    margin: 5px;
+    width: 90px;
+    height: 50px;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    transform: scale(1.2);
+}
+button[onclick="verde()"]{
+    background-color: rgb(23, 195, 0);
+    width: 120px;
+}
+button[onclick="amarelo()"]{
+    background-color: rgb(255, 243, 20);
+    width: 120px;
+}
+button[onclick="vermelho()"]{
+    background-color: rgb(253, 31, 31);
+    width: 120px;
+}
+button[onclick="limpar()"] {
+    background-color: rgb(154, 154, 154);
+    width: 120px;
+}
+button[onclick="automatico()"] {
+    background-color: rgb(154, 154, 154);
+    width: 120px;
+}
